@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 268" width="880" height="268" role="img" aria-label="Done: the noticing rule, tested on 45 days and my own meals, a clickable demo and a one-tap meal logger. Next: fewer false alarms, then test on new days, live sensor readings, and the first experiment, on me. Later: guessing the meal, the map, diabetes, camera and sensor." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="276" height="268" rx="20" fill="#171d26" />
+<rect x="0" y="0" width="276" height="54" rx="20" fill="#1f72d4" />
+<rect x="0" y="30" width="276" height="24" rx="0" fill="#1f72d4" />
+<text x="24" y="35" font-size="21" font-weight="700" fill="#ffffff" text-anchor="start">Done</text>
+<text x="44" y="88" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">The noticing rule, tested</text>
+<text x="44" y="113" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">on 45 days and my meals</text>
+<text x="44" y="163" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">A clickable demo</text>
+<text x="44" y="213" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">A one-tap meal logger</text>
+<circle cx="28" cy="82" r="4.5" fill="#1f72d4" />
+<circle cx="28" cy="157" r="4.5" fill="#1f72d4" />
+<circle cx="28" cy="207" r="4.5" fill="#1f72d4" />
+<rect x="302" y="0" width="276" height="268" rx="20" fill="#171d26" />
+<rect x="302" y="0" width="276" height="54" rx="20" fill="#e76624" />
+<rect x="302" y="30" width="276" height="24" rx="0" fill="#e76624" />
+<text x="326" y="35" font-size="21" font-weight="700" fill="#1b1207" text-anchor="start">Next</text>
+<text x="346" y="88" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">Fewer false alarms,</text>
+<text x="346" y="113" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">then test on new days</text>
+<text x="346" y="163" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">Live sensor readings</text>
+<text x="346" y="213" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">The first experiment,</text>
+<text x="346" y="238" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">on me</text>
+<circle cx="330" cy="82" r="4.5" fill="#e76624" />
+<circle cx="330" cy="157" r="4.5" fill="#e76624" />
+<circle cx="330" cy="207" r="4.5" fill="#e76624" />
+<rect x="604" y="0" width="276" height="268" rx="20" fill="#171d26" />
+<rect x="604" y="0" width="276" height="54" rx="20" fill="#2f353d" />
+<rect x="604" y="30" width="276" height="24" rx="0" fill="#2f353d" />
+<text x="628" y="35" font-size="21" font-weight="700" fill="#f0f6fc" text-anchor="start">Later</text>
+<text x="648" y="88" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">Guessing the meal</text>
+<text x="648" y="138" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">The map</text>
+<text x="648" y="188" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">Diabetes</text>
+<text x="648" y="238" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start">Camera and sensor</text>
+<circle cx="632" cy="82" r="4.5" fill="#9198a1" />
+<circle cx="632" cy="132" r="4.5" fill="#9198a1" />
+<circle cx="632" cy="182" r="4.5" fill="#9198a1" />
+<circle cx="632" cy="232" r="4.5" fill="#9198a1" />
+</svg>

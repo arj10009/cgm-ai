@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" role="img" aria-label="One pair of days. Day A: lunch, then no walk. Day B: the same lunch, then a walk. A coin decides which day comes first. The curves are examples, not real results." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="432" height="262" rx="20" fill="#2c1a12" />
+<text x="28" y="42" font-size="22" font-weight="800" fill="#f0f6fc" text-anchor="start">Day A</text>
+<text x="28" y="68" font-size="17.5" font-weight="400" fill="#f0f6fc" text-anchor="start">Lunch, then no walk</text>
+<g transform="translate(0 6)"><path d="M28 176C80 176 100 172 138 128S196 84 230 88S306 142 404 168" fill="none" stroke="#e76624" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M28 190H404" fill="none" stroke="#2f353d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="0" y="206" width="432" height="56" rx="20" fill="#e76624" />
+<rect x="0" y="206" width="432" height="24" rx="0" fill="#e76624" />
+<text x="216" y="241" font-size="21" font-weight="700" fill="#1b1207" text-anchor="middle">Change nothing</text>
+<rect x="448" y="0" width="432" height="262" rx="20" fill="#10233b" />
+<text x="476" y="42" font-size="22" font-weight="800" fill="#f0f6fc" text-anchor="start">Day B</text>
+<text x="476" y="68" font-size="17.5" font-weight="400" fill="#f0f6fc" text-anchor="start">Same lunch, then a walk</text>
+<g transform="translate(448 6)"><path d="M28 176C80 176 100 170 142 144S204 122 234 126S310 156 404 170" fill="none" stroke="#338ced" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M28 190H404" fill="none" stroke="#2f353d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g>
+<rect x="448" y="206" width="432" height="56" rx="20" fill="#1f72d4" />
+<rect x="448" y="206" width="432" height="24" rx="0" fill="#1f72d4" />
+<text x="664" y="241" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Change one thing</text>
+<circle cx="440" cy="103" r="42" fill="#0d1117" />
+<circle cx="440" cy="103" r="35" fill="#f2c14b" stroke="#c8932a" stroke-width="4"/>
+<text x="440" y="110" font-size="17" font-weight="800" fill="#5a3d05" text-anchor="middle">COIN</text>
+</svg>
