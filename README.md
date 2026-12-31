@@ -6,7 +6,11 @@
 
 The whole plan in under three minutes, with sound:
 
-VIDEO_LINK
+
+
+https://github.com/user-attachments/assets/6a5fac84-6dcc-40b9-8d41-d0fae33f1c0a
+
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/day-dark.svg">
