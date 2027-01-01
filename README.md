@@ -1,14 +1,14 @@
 # Your glucose went up. But why?
 
 > [!IMPORTANT]
-> **This is the plan, not a finished app.** The noticing part has been tested on my own recorded data. The rest comes next.
+> **This is a prototype, not a finished app.** The noticing part has been tested on my own recorded data. The rest comes next.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/banner-dark.svg">
   <img alt="Big glucose rises noticed, out of 45. A simple high alarm noticed 25. My climb rule noticed 44." src="figures/banner-light.svg" width="100%">
 </picture>
 
-**A glucose sensor shows you every rise. It can't tell you what caused it, or what to change. I'm planning an app that finds out what works for your body, one change at a time.**
+**A glucose sensor shows you every rise. It can't tell you what caused it, or what to change. I'm building an app that finds out what works for your body, one change at a time.**
 
 The whole plan in under three minutes, with sound:
 
